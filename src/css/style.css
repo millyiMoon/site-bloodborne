@@ -1,0 +1,44 @@
+.inicio {
+    background-image: url('../img/fundo.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 150px 0 150px;
+}
+
+
+.inicio .img-logo {
+    height: 110px;
+}
+
+.inicio .img-escrita {
+    height: 180px;
+}
+
+.meio {
+    background-image: url('../img/fundo-visao-geral.png');
+    background-color: black;
+    height: 800px;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+}
+
+
+.img-maria {
+    height: 600px;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.title{
+    color: white;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
